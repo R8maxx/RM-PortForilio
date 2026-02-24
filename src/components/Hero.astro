@@ -1,0 +1,142 @@
+<section id="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-tag" id="hero-tag">
+        <span class="dot"></span>Disponible para proyectos
+      </div>
+      <h1 class="hero-name" id="hero-name">César Rozas<br />Jiménez</h1>
+      <div class="hero-alias" id="hero-alias">
+        <span id="alias-text"></span><span class="cursor"></span>
+      </div>
+      <p class="hero-description" id="hero-desc">
+        Fullstack Senior Developer. Arquitectura de servidores, revisión de código, seguridad y mantenimiento. +5 años construyendo software que funciona.
+      </p>
+      <div class="hero-cta" id="hero-cta">
+        <a href="#contact" class="btn btn-primary">Contactar</a>
+        <a href="#projects" class="btn">Ver proyectos →</a>
+      </div>
+    </div>
+    <div class="hero-glow"></div>
+  </div>
+</section>
+
+<style>
+  #hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-tag {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    font-weight: 400;
+  }
+  .hero-tag .dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background: #34c759;
+    border-radius: 50%;
+    margin-right: 10px;
+    animation: pulse-dot 2s ease infinite;
+  }
+
+  @keyframes pulse-dot {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+
+  .hero-name {
+    font-family: var(--font-sans);
+    font-size: clamp(3rem, 8vw, 6rem);
+    font-weight: 600;
+    letter-spacing: -0.04em;
+    line-height: 1.05;
+    margin-bottom: 8px;
+    background: linear-gradient(
+      90deg,
+      var(--text-primary) 0%,
+      var(--text-primary) 40%,
+      var(--accent) 50%,
+      var(--text-primary) 60%,
+      var(--text-primary) 100%
+    );
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer 6s ease-in-out infinite;
+  }
+
+  @keyframes shimmer {
+    0%, 100% { background-position: 200% center; }
+    50% { background-position: -200% center; }
+  }
+
+  .hero-alias {
+    font-family: var(--font-mono);
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+    color: var(--accent);
+    font-weight: 300;
+    margin-bottom: 32px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .cursor {
+    display: inline-block;
+    width: 2px;
+    height: 1.1em;
+    background: var(--accent);
+    margin-left: 2px;
+    animation: blink 1s step-end infinite;
+    vertical-align: text-bottom;
+  }
+
+  @keyframes blink {
+    50% { opacity: 0; }
+  }
+
+  .hero-description {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    max-width: 520px;
+    line-height: 1.8;
+    font-weight: 300;
+  }
+
+  .hero-cta {
+    margin-top: 48px;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .hero-glow {
+    position: absolute;
+    top: 20%;
+    right: -10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    filter: blur(80px);
+  }
+
+  @media (max-width: 768px) {
+    .hero-cta { flex-direction: column; }
+    .hero-cta :global(.btn) { justify-content: center; }
+  }
+</style>

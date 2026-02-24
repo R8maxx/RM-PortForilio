@@ -1,0 +1,155 @@
+<section id="about">
+  <div class="container">
+    <div class="section-label reveal">Sobre mí</div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="text-reveal" data-scroll-reveal>
+          Soy César, aunque en el mundo del código me conocen como R8maxx. Llevo más de 5 años desarrollando software fullstack, desde la arquitectura del backend hasta la interfaz que toca el usuario.
+        </p>
+        <p class="text-reveal" data-scroll-reveal>
+          Actualmente me dedico a liderar la revisión y organización de issues del equipo, mientras programo, gestiono servidores y me aseguro de que la seguridad y el mantenimiento estén siempre al día.
+        </p>
+        <p class="text-reveal" data-scroll-reveal>
+          Mi filosofía es simple: código limpio, infraestructura sólida y procesos que escalen. Si algo puede automatizarse, debería estar automatizado.
+        </p>
+      </div>
+      <div class="about-terminal reveal">
+        <div class="terminal-bar">
+          <span class="terminal-dot red"></span>
+          <span class="terminal-dot yellow"></span>
+          <span class="terminal-dot green"></span>
+          <span class="terminal-title">r8maxx — bash — 80×24</span>
+        </div>
+        <div class="terminal-body">
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-key">nombre:</span>
+            <span class="terminal-value">César Rozas Jiménez</span>
+          </div>
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-key">alias:</span>
+            <span class="terminal-value">R8maxx</span>
+          </div>
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-key">rol:</span>
+            <span class="terminal-value">Fullstack Senior Developer</span>
+          </div>
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-key">enfoque:</span>
+            <span class="terminal-value">Backend · Infra · Seguridad</span>
+          </div>
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-key">exp:</span>
+            <span class="terminal-value">+5 años</span>
+          </div>
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-key">ubicación:</span>
+            <span class="terminal-value">España</span>
+          </div>
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-key">estado:</span>
+            <span class="terminal-value" style="color:#34c759">● disponible</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: start;
+  }
+
+  .about-text p,
+  .about-text .text-reveal {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 20px;
+    font-weight: 300;
+    line-height: 1.9;
+  }
+
+  .text-reveal :global(.word) {
+    color: var(--text-muted);
+    transition: color 0.3s;
+    display: inline;
+  }
+  .text-reveal :global(.word.lit) {
+    color: var(--text-primary);
+  }
+
+  .about-terminal {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+
+  .terminal-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 18px;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .terminal-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+  }
+  .terminal-dot.red { background: #ff5f57; }
+  .terminal-dot.yellow { background: #febc2e; }
+  .terminal-dot.green { background: #28c840; }
+
+  .terminal-title {
+    flex: 1;
+    text-align: center;
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    letter-spacing: 0.05em;
+  }
+
+  .terminal-body {
+    padding: 24px;
+    font-size: 0.78rem;
+    line-height: 2;
+  }
+
+  .terminal-line {
+    display: flex;
+    gap: 8px;
+    opacity: 0;
+  }
+
+  .terminal-prompt {
+    color: var(--accent);
+    white-space: nowrap;
+    user-select: none;
+  }
+
+  .terminal-key {
+    color: var(--text-muted);
+    min-width: 100px;
+  }
+
+  .terminal-value {
+    color: var(--text-primary);
+    font-weight: 400;
+  }
+
+  @media (max-width: 768px) {
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  }
+</style>
